@@ -8,5 +8,5 @@ nbsphinx==0.8.12
 python-dotenv[cli]
 sphinx_copybutton
 sphinx_rtd_theme>=0.5.1
-docutils==0.17.1
+docutils==0.23.1
 
